@@ -1,6 +1,6 @@
 # Testing of the https://next.isthereanydeal.com/
 
-| Header |  | | Result |
+| Header | Desktop | Mobil | Result |
 | ---         |    ---   |   ---  |   --- |
 | Logo   | | | |
 | Search   | | | |
@@ -9,7 +9,7 @@
 | Settings   | | | |
 | Log In   | | | |
 
-| Main Navigation |  | Result |
+| Main Navigation | Desktop | Mobil | Result |
 | ---         |    ---      |   ---      |       --- |
 |  | | | |
 |  | | | |
