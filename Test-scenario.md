@@ -1,8 +1,7 @@
 # Testing of the https://next.isthereanydeal.com/
 
-| Left-aligned | Center-aligned | Right-aligned |
+| Header |  | Result |
 | ---         |    ---      |          --- |
-| **Header**   | | |
 | Logo   | | |
 | Search   | | |
 | Country   | | |
@@ -10,5 +9,11 @@
 | Settings   | | |
 | Log In   | | |
 
+| Main Navigation |  | Result |
+| ---         |    ---      |          --- |
+|  | | |
+|  | | |
+|  | | |
+|  | | |
+|  | | |
 
-| Main navigation   | | |
