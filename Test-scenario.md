@@ -1,40 +1,48 @@
 # Testing of the https://next.isthereanydeal.com/
 
-| **Header** | Contain items | 
-| ---       |       --- |
-| | Logo, Search, Country, Currency, Settings, Login | 
-| Desktop | **Tested** |
-| Mobil| |
+|1.| **Header** | Contains items | 
+|--- | ---       |       --- |
+|| | Logo, Search, Country, Currency, Settings, Login | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
 
-| **Main navigation** | Contain items | 
-| ---       |       --- |
-| |  | 
-| Desktop | **Tested** |
-| Mobil| |
+|2.| **Main navigation** | Contains items | 
+|--- | ---       |       --- |
+|| |  | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
 
-| **Foooter** | Contain items | 
-| ---       |       --- |
-| |  | 
-| Desktop | **Tested** |
-| Mobil| |
+|3.| **Foooter** | Contains items | 
+|--- | ---       |       --- |
+|| |  | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
 
-| **Home Page** | Contain items | 
-| ---       |       --- |
-| Link | https://next.isthereanydeal.com/ | 
-| Desktop | **Tested** |
-| Mobil| |
 
-| **Profile Overview** | Contains items | 
-| ---       |       --- |
-| Link | https://next.isthereanydeal.com/user/home/ | 
-| Desktop | **Tested** |
-| Mobil| |
+|4.| **Home Page** | Contains items | 
+|--- | ---       |       --- |
+|| Link | https://next.isthereanydeal.com/ | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
 
-| **Deals** | Contains items | 
-| ---       |       --- |
-| Link | https://next.isthereanydeal.com/deals/ | 
-| Desktop | **Tested** |
-| Mobil| |
+
+|5.| **Profile Overview** | Contains items | 
+|---| ---       |       --- |
+|| Link | https://next.isthereanydeal.com/user/home/ | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
+
+|| **Deals** | Contains items | 
+|---  | ---       |       --- |
+|| Link | https://next.isthereanydeal.com/deals/ | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
 
 
 
