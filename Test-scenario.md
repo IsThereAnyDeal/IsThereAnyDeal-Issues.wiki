@@ -42,7 +42,7 @@ __# Testing of the https://next.isthereanydeal.com/
 |6.| **Deals** | Contains items | 
 |---  | ---       |       --- |
 |||Search in Deals, Filters, Filtres drop-down, Sorting - ascending/descending, `btn-tgl lite-tgl` (reduction of the gamelist), Options, Presets, Game list, Game tags, Game details on the right side, Add to collection, Add to waitlist, Ignore, Flag In Collection, Flag in waitlist, link for seller | 
-|| **Link** | **https://next.isthereanydeal.com/deals/** | 
+|| _Link_ | _https://next.isthereanydeal.com/deals/_ | 
 || Desktop | **Tested** |
 || Mobil| |
 ||**Final Result**||
