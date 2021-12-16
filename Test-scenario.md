@@ -3,7 +3,7 @@ Testing of the https://next.isthereanydeal.com/
 
 |1.| **Header** | Contains items | 
 |--- | ---       |       --- |
-|| | Logo, Search, Country, Currency, Settings, Login, Log out, Username, Link to the Profile Overview | 
+|| | Disclaimer, Logo, Search, Country, Currency, Settings, Login, Log out, Username, Link to the Profile Overview | 
 || Desktop | **Tested** |
 || Mobil| |
 ||**Final Result**||
