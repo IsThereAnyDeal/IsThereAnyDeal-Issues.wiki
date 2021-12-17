@@ -48,6 +48,14 @@ Testing of the https://next.isthereanydeal.com/
 || Mobil| |
 ||**Final Result**||
 
+|6.| **Game Page** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/deals/_ [game page] | 
+|| Desktop | **In proggress** |
+|| Mobil| |
+||**Final Result**||
+
 
 
 
