@@ -48,7 +48,7 @@ Testing of the https://next.isthereanydeal.com/
 || Mobil| |
 ||**Final Result**||
 
-|7.| **Game Page** | Contains items | 
+|7.| **Info Page** | Contains items | 
 |---  | ---       |       --- |
 ||| | 
 || _Link_ | _https://next.isthereanydeal.com/deals/_ [game page] | 
