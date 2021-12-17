@@ -3,7 +3,7 @@ Testing of the https://next.isthereanydeal.com/
 
 |1.| **Header** | Contains items | 
 |--- | ---       |       --- |
-|| | Disclaimer, Logo, Search, Country, Currency, Settings, Login, Log out, Username, Link to the Profile Overview | 
+|| | Title, Disclaimer, Logo, Search, Country, Currency, Settings, Login, Log out, Username, Link to the Profile Overview | 
 || Desktop | **Tested** |
 || Mobil| |
 ||**Final Result**||
@@ -48,7 +48,7 @@ Testing of the https://next.isthereanydeal.com/
 || Mobil| |
 ||**Final Result**||
 
-|6.| **Game Page** | Contains items | 
+|7.| **Game Page** | Contains items | 
 |---  | ---       |       --- |
 ||| | 
 || _Link_ | _https://next.isthereanydeal.com/deals/_ [game page] | 
