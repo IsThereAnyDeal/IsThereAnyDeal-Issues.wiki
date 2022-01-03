@@ -51,10 +51,68 @@ Testing of the https://next.isthereanydeal.com/
 |7.| **Info Page** | Contains items | 
 |---  | ---       |       --- |
 ||| | 
-|| _Link_ | _https://next.isthereanydeal.com/deals/_ [game page] | 
-|| Desktop | **In proggress** |
+|| _Link_ | _https://next.isthereanydeal.com/deals/[game page]_ | 
+|| Desktop | **Tested** |
 || Mobil| |
 ||**Final Result**||
+
+|8.| **Bundles** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/bundles/_ | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
+
+|9.| **Bundle page** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/bundles/[number of the bundle]_  | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
+
+|10.| **Vouchers** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/vouchers/_  | 
+|| Desktop | **Tested** |
+|| Mobil| |
+||**Final Result**||
+
+
+|11.| **Vouchers - Details** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/vouchers/[number of the detail page]_  | 
+|| Desktop | **Error** |
+|| Mobil| |
+||**Final Result**||
+
+|12.| **Giveaways** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/giveaways/_  | 
+|| Desktop | **Tested*** |
+|| Mobil| |
+||**Final Result**||
+
+|13.| **Giveaways - Details** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/giveaways/[number of the giveaway]_  | 
+|| Desktop | **Tested*** |
+|| Mobil| |
+||**Final Result**||
+
+|14.| **Waitlist** | Contains items | 
+|---  | ---       |       --- |
+||| | 
+|| _Link_ | _https://next.isthereanydeal.com/giveaways/[number of the giveaway]_  | 
+|| Desktop | **Tested*** |
+|| Mobil| |
+||**Final Result**||
+
 
 
 
