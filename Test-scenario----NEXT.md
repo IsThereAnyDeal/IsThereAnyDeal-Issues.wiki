@@ -50,7 +50,7 @@ Testing of the https://next.isthereanydeal.com/
 
 |7.| **Info Page** | Contains items | 
 |---  | ---       |       --- |
-||| | 
+||| Price info, History, Stats, Regions, Add to the waitlist, Remove from the waitlist, Add to the collection, Remove from the collection, Ignore | 
 || _Link_ | _https://next.isthereanydeal.com/deals/[game page]_ | 
 || Desktop | **Tested** |
 || Mobil| |
@@ -58,7 +58,7 @@ Testing of the https://next.isthereanydeal.com/
 
 |8.| **Bundles** | Contains items | 
 |---  | ---       |       --- |
-||| | 
+||| Search in Bundles, Filters, Sorting, Options, Presets, Bundle| 
 || _Link_ | _https://next.isthereanydeal.com/bundles/_ | 
 || Desktop | **Tested** |
 || Mobil| |
