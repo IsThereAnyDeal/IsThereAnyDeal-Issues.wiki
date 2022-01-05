@@ -8,11 +8,11 @@ Testing of the https://next.isthereanydeal.com/
 || | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users. | 
 || |Logo| The logo is displaying properly and clicking on it moves users to the front page. |
 || |Search| The search input is displaying properly on the right side of the logo.
-* There is possible to type text into the input
-* The search field contains the image of the loop
-* The placeholder with the text "Search on any games and deals"
-* The placeholder disappears after inserting the first letter of the searched expression
-* By pressing an enter key it moves users to the page with the searched results
+||||-> There is possible to type text into the input|
+||||-> The search field contains the image of the loop|
+||||-> The placeholder with the text "Search on any games and deals"|
+||||-> The placeholder disappears after inserting the first letter of the searched expression|
+||||-> By pressing an enter key it moves users to the page with the searched results |
 || |Country||
 || |Currency||
 || |Settings||
