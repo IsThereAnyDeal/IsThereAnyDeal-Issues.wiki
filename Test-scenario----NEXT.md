@@ -3,11 +3,16 @@ Testing of the https://next.isthereanydeal.com/
 
 |1.|**Header**| Contains items | Description | 
 |--- |---| ---       |       --- |
-|| | Favicon| The favicon is displaying properly in the browser tab next to the title|
-|| | Title | The title is displaying properly in the browser tab. It contains a text "IsThereAnyDeal".| 
-|| | Disclaimer| The disclaimer is  displaying properly after first loading of the website or after deleting cookies. It contains information for users.| 
-|| |Logo| The logo is displaying properly and clicking on it moves user to front page|
-|| |Search||
+|| | Favicon| The favicon is displaying properly in the browser tab next to the title. |
+|| | Title | The title is displaying properly in the browser tab. It contains the text "IsThereAnyDeal". | 
+|| | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users. | 
+|| |Logo| The logo is displaying properly and clicking on it moves users to the front page. |
+|| |Search| The search input is displaying properly on the right side of the logo.
+* There is possible to type text into the input
+* The search field contains the image of the loop
+* The placeholder with the text "Search on any games and deals"
+* The placeholder disappears after inserting the first letter of the searched expression
+* By pressing an enter key it moves users to the page with the searched results
 || |Country||
 || |Currency||
 || |Settings||
