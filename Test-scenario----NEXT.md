@@ -1,12 +1,30 @@
 Testing of the https://next.isthereanydeal.com/
 ---
 
-|1.| **Header** | Contains items | 
-|--- | ---       |       --- |
-|| | Title, Disclaimer, Logo, Search, Country, Currency, Settings, Login, Log out, Username, Link to the Profile Overview | 
-|| Desktop | **Tested** |
-|| Mobil| |
-||**Final Result**||
+|1.|**Header**| Contains items | Description | 
+|--- |---| ---       |       --- |
+|| | Favicon| The favicon is displaying properly in the browser tab next to the title|
+|| | Title | The title is displaying properly in the browser tab. It contains a text "IsThereAnyDeal".| 
+|| | Disclaimer| The disclaimer is  displaying properly after first loading of the website or after deleting cookies. It contains information for users.| 
+|| |Logo| The logo is displaying properly and clicking on it moves user to front page|
+|| |Search||
+|| |Country||
+|| |Currency||
+|| |Settings||
+|| |Login||
+|| |Log out||
+|| |Username||
+|| |Link to the Profile Overview||
+|| |||
+|| |||
+|||| |
+|| Desktop | **Tested** ||
+|| Mobil| ||
+||**Final Result**|||
+
+
+***
+
 
 |2.| **Main navigation** | Contains items | 
 |--- | ---       |       --- |
