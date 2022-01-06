@@ -1,7 +1,7 @@
 Testing of the https://next.isthereanydeal.com/
 ---
 
-|1.|**Header**| Contains items | Description | 
+|1.|**Header**| Items | Description | 
 |--- |---| ---       |       --- |
 || | Favicon| The favicon is displaying properly in the browser tab next to the title. |
 || | Title | The title is displaying properly in the browser tab. It contains the text "IsThereAnyDeal". | 
@@ -17,7 +17,8 @@ Testing of the https://next.isthereanydeal.com/
 || ||-> The pop-up Select country is displaying after clicking on the "Country" in the header. It contains two parts "Select Country" and "Find Country" |
 ||||--> The Select Country is displaying properly on the pop-up on the top. It contains up 1 up to 4 last selected countries.|
 ||||--> The Find Country is displaying properly on the pop-up below. Clicking on it shows the cursor for typing. Inserting the first letter expands a select box with 5 countries that contain this letter. By typing the full name of any country, for instance, "Canada", it will display Canada to be able to select it. Clicking on "Canada" makes the pop-up disappear and the country "Canada" will display in the item  "Country" as "CA"|
-|| |Currency||
+|| |Currency|The currency is displayed properly. It contains a currency according to the default or selected country. By clicking on it is displayed pop-up "Select Currency".|
+||||-> The pop-up "Select Currency" is displaying properly. Clicking on some currency makes the pop-up disappear and chosen currency will display in the item "Currency".|
 || |Settings||
 || |Login||
 || |Log out||
