@@ -7,13 +7,16 @@ Testing of the https://next.isthereanydeal.com/
 || | Title | The title is displaying properly in the browser tab. It contains the text "IsThereAnyDeal". | 
 || | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users. | 
 || |Logo| The logo is displaying properly and clicking on it moves users to the front page. |
-|| |Search| The search input is displaying properly on the right side of the logo.
+|| |Search| The search input is displaying properly.
 ||||-> There is possible to type text into the input|
 ||||-> The search field contains the image of the loop|
 ||||-> The placeholder with the text "Search on any games and deals"|
 ||||-> The placeholder disappears after inserting the first letter of the searched expression|
 ||||-> By pressing an enter key it moves users to the page with the searched results |
-|| |Country||
+|| |Country|The Country is displaying. It displays a default or selected country, for instance "US". Clicking on it displays a pop-up "Select Country" |
+|| ||-> The pop-up Select country is displaying after clicking on the "Country" in the header. It contains two parts "Select Country" and "Find Country" |
+||||--> The Select Country is displaying properly on the pop-up on the top. It contains up 1 up to 4 last selected countries.|
+||||--> The Find Country is displaying properly on the pop-up below. Clicking on it shows the cursor for typing. Inserting the first letter expands a select box with 5 countries that contain this letter. By typing the full name of any country, for instance, "Canada", it will display Canada to be able to select it. Clicking on "Canada" makes the pop-up disappear and the country "Canada" will display in the item  "Country" as "CA"|
 || |Currency||
 || |Settings||
 || |Login||
