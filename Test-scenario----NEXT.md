@@ -5,7 +5,7 @@ Testing of the https://next.isthereanydeal.com/
 |--- |---| ---       |       --- |
 || | Favicon| The favicon is displaying properly in the browser tab next to the title. |
 || | Title | The title is displaying properly in the browser tab. It contains the text "IsThereAnyDeal". | 
-|| | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users. | 
+|| | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users and two links a "progress" and a "What do you think" https://discord.com/invite/XrsuY8A. By clicking on links users are moved to the Discord channel of the ITAD community. | 
 || |Logo| The logo is displaying properly and clicking on it moves users to the front page. |
 || |Search| The search input is displaying properly.
 ||||-> There is possible to type text into the input|
@@ -19,11 +19,14 @@ Testing of the https://next.isthereanydeal.com/
 ||||--> The Find Country is displaying properly on the pop-up below. Clicking on it shows the cursor for typing. Inserting the first letter expands a select box with 5 countries that contain this letter. By typing the full name of any country, for instance, "Canada", it will display Canada to be able to select it. Clicking on "Canada" makes the pop-up disappear and the country "Canada" will display in the item  "Country" as "CA"|
 || |Currency|The currency is displayed properly. It contains a currency according to the default or selected country. By clicking on it is displayed pop-up "Select Currency".|
 ||||-> The pop-up "Select Currency" is displaying properly. Clicking on some currency makes the pop-up disappear and chosen currency will display in the item "Currency".|
-|| |Settings| The Settings is displaying properly as an icon of the sprocket and clicking on it moves users to the page "Account Settings"|
+|| |Settings| The Settings is displaying properly as an icon of the "sprocket" and clicking on it moves users to the page "Account Settings"|
 || |SIGN IN| The Sign in is displaying properly and clicking on it display a pop-up for to sign in. |
 || ||-> The pop-up for to SIGN IN is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account.|
-|| ||--> "Sign in through Steam" - It is displaying properly. It contains an icon of Steam and clicking on it moves users to the sign in page of steamcommunity.com. After logging in are users moved back to the ITAD home page. |
-|| ||--> "Sign in using IsThereAnyDeal account"|
+|| ||--> "Sign in through Steam" is displaying properly. It contains an icon of Steam and clicking on it redirect users to the login page https://steamcommunity.com/openid/login. After logging in users are redirected back to the ITAD homepage. |
+|| ||--> "Sign in using IsThereAnyDeal account" is displaying properly. It contains 3 items: "Email" input, "Password" input and a button "Sign in". |
+||||---> "Email" input is displayed properly. It is possible to type into the input. Input is validating a proper email format. The validation of the wrong email format is displayed as a red border of the input, displayed an error message on the top of the pop-up which is possible to close by the cross on the top right corner and while mouse over the input is displayed a white bubble and an error description. |
+||||---> "Password" input is displayed properly. It is possible to type into the input but all password characters are hidden into dots for security reasons.|
+||||---> button "Sign in"|
 || ||--> "Forgot password"|
 || ||--> "Create new account"|
 || |SIGN OUT||
