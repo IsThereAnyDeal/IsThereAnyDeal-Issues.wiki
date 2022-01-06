@@ -30,7 +30,8 @@ Testing of the https://next.isthereanydeal.com/
 || ||--> The link "Forgot password" is displaying properly. The link is underlined and while mouse over is changing its colour from light grey to white. After clicking on it is displaying a pop-up for a "Password Reset". The pop-up contains an "Email" input and a button "Reset password". |
 || ||---> The "Email" input is displaying properly. The input is validating while it is not filled up or the format of the email is not correct. While validating has the input a red border and on the top of the pop-up is displayed an error message.|
 || ||The button "Password Reset" is displaying properly with the blue colour of the button and white text "Reset Password". While mouse over button is changed into a lighter shade of blue and the text "Sign in" is changed into a dark grey colour. Clicking on the button while input is filled up correctly the pop-up disappears and is displayed a message "Please check your email We have sent you an email with password reset link" |
-|| |Set your new password||
+|| |Password reset - email||
+|| |Set your new password - pop-up||
 || ||--> "Create new account"|
 || |Error message||
 || |SIGN OUT||
