@@ -22,7 +22,7 @@ Testing of the https://next.isthereanydeal.com/
 || |Settings| The Settings is displaying properly as an icon of the sprocket and clicking on it moves users to the page "Account Settings"|
 || |SIGN IN| The Sign in is displaying properly and clicking on it display a pop-up for to sign in. |
 || ||-> The pop-up for to SIGN IN is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account.|
-|| ||--> "Sign in through Steam" -|
+|| ||--> "Sign in through Steam" - It is displaying properly. It contains an icon of Steam and clicking on it moves users to the sign in page of steamcommunity.com. After logging in are users moved back to the ITAD home page. |
 || ||--> "Sign in using IsThereAnyDeal account"|
 || ||--> "Forgot password"|
 || ||--> "Create new account"|
