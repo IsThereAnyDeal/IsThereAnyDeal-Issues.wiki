@@ -5,7 +5,7 @@ Testing of the https://next.isthereanydeal.com/
 |--- |---| ---       |       --- |
 || | Favicon| The favicon is displaying properly in the browser tab next to the title. |
 || | Title | The title is displaying properly in the browser tab. It contains the text "IsThereAnyDeal". | 
-|| | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users and two links a "progress" and a "What do you think" https://discord.com/invite/XrsuY8A. By clicking on links users are moved to the Discord channel of the ITAD community. | 
+|| | Disclaimer| The disclaimer is displaying properly after first loading of the website or after deleting cookies. It contains information for users and two links a "progress" and a "What do you think" https://discord.com/invite/XrsuY8A. By clicking on links users are moved to the Discord channel of the ITAD community. The Disclaimer is possible to close by the cross next to the headline and it is not displaying while the following browsing on the websites. | 
 || |Logo| The logo is displaying properly and clicking on it moves users to the front page. |
 || |Search| The search input is displaying properly.
 ||||-> There is possible to type text into the input|
@@ -21,13 +21,13 @@ Testing of the https://next.isthereanydeal.com/
 ||||-> The pop-up "Select Currency" is displaying properly. Clicking on some currency makes the pop-up disappear and chosen currency will display in the item "Currency".|
 || |Settings| The Settings is displaying properly as an icon of the "sprocket" and clicking on it moves users to the page "Account Settings"|
 || |SIGN IN| The Sign in is displaying properly and clicking on it display a pop-up for to sign in. |
-|| ||-> The pop-up for to SIGN IN is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account.|
+|| ||-> The pop-up for to SIGN IN is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account. The pop-up is possible to close by the cross on the top right corner.|
 || ||--> "Sign in through Steam" is displaying properly. It contains an icon of Steam and clicking on it redirect users to the login page https://steamcommunity.com/openid/login. After logging in users are redirected back to the ITAD homepage. |
 || ||--> "Sign in using IsThereAnyDeal account" is displaying properly. It contains 3 items: "Email" input, "Password" input and a button "Sign in". |
 ||||---> The "Email" input is displayed properly. It is possible to type into the input. Input is validating a proper email format. The validation of the wrong email format is displayed as a red border of the input, displayed an error message on the top of the pop-up which is possible to close by the cross on the top right corner and while mouse over the input is displayed a white bubble and an error description. |
 ||||---> The "Password" input is displayed properly. It is possible to type into the input but all password characters are hidden into dots for security reasons. If the password is incorrect, on the top of the pop-up is displayed an error message and the incorrect password disappear from the input.|
 ||||---> The button "Sign in" is displaying correctly with the blue colour of the button and white text "Sign in". While mouse over button is changed into a lighter shade of blue and the text "Sign in" is changed into a dark grey colour. Clicking on the button while inputs are not filled up are displayed red borders around inputs and on the top of the pop-up are displayed two error messages. Clicking on the button while inputs are filled up correctly is moving the user into his account and the page the user was originally on when he logged in is displayed. |
-|| ||--> "Forgot password"|
+|| ||--> The link "Forgot password" is displaying properly. The link is underlined and while mouse over is changing its colour from light grey to white. After clicking on it is displaying a pop-up for a "Password Reset"|
 || ||--> "Create new account"|
 || |SIGN OUT||
 || |Username||
