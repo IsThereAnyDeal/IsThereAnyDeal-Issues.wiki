@@ -47,6 +47,8 @@ Testing of the https://next.isthereanydeal.com/
 || |Set your new password - pop-up||
 || |||
 || | Create new account - link |--> The link "Create new account"|
+|| |||
+|| |||
 || | ERROR MESSAGE ||
 || | **SIGN OUT** ||
 || | **USERNAME** ||
