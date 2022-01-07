@@ -169,6 +169,8 @@ Testing of the https://next.isthereanydeal.com/
 || Mobil| |
 ||**Final Result**||
 
++ A page for Search results
+
 
 
 
