@@ -1,3 +1,10 @@
+||||
+|---|---|---|
+||||
+||||
+||||
+
+
 Common items on the websites.
 Pop-up
 Inputs
@@ -5,3 +12,6 @@ Buttons -  with the blue colour of the button and white text "Sign in". While mo
 links - The link is underlined and while mouse over is changing its colour from light grey to white.
 Forms
 links
+
+Error message
+Positive message
