@@ -48,12 +48,13 @@ Testing of the https://next.isthereanydeal.com/
 || |Password - input| The "Password" input is displayed properly. It contains a placeholder "Your password" which disappears after inserting the first letter. It is possible to type into the input but all password characters are hidden into dots for security reasons.|
 || |Use strong password - link| The link is displaying properly and clicking on it moves users to the page https://xkcd.com/936/|
 || |Repeat Password - input| The "Repeat Password" input is displayed properly. It contains a placeholder "Your password again" which disappears after inserting the first letter. It is possible to type into the input but all password characters are hidden into dots for security reasons. |
+|| |Reset password - button| The button "Password Reset" is displaying properly. Clicking on the button while input is filled up correctly the pop-up disappears and is displayed a message "Your password has been changed You can now log in" where "log in" is a link and clicking on it is displayed the pop-up for signing in. |
+|| |||
 || |Password reset (While already logged in) pop-up| The pop-up "Password reset - You are already logged in" is displaying properly. It contains a text "You are already logged in as Markitka Go to your settings if you want to change your password." where "settings contains a link" to the Settings page https://isthereanydeal.com/settings/account/|
 || |||
 || | Create new account - link |--> The link "Create new account"|
 || |||
 || |||
-|| | ERROR MESSAGE ||
 || | **SIGN OUT** ||
 || | **USERNAME** ||
 || |Link to the Profile Overview||
