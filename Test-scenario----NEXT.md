@@ -63,8 +63,8 @@ Testing of the https://next.isthereanydeal.com/
 || |||
 || |||
 || | **SIGN OUT** | The "Sign out" is displaying properly. It contains an icon of the "exit" and the text "SIGN OUT". Clicking on it sign out the user.|
-|| | **USERNAME** | The User name is displaying properly in the right part of the header It is displayed directly after signing up. It is not displayed while the user is not signed up. It contains an icon o|
-|| |Link to the Profile Overview||
+|| | **USERNAME** | The User name is displaying properly in the right part of the header It is displayed directly after signing up. It is not displayed while the user is not signed up. It contains an icon of the astronaut/robot. Clicking on it moves users to the page "Profile overview".|
+
 || |||
 || |||
 || |||
