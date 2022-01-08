@@ -9,22 +9,17 @@ Testing of the https://next.isthereanydeal.com/
 || | **LOGO** | The logo is displaying properly and clicking on it moves users to the front page. |
 || |||
 || |||
-|| | **SEARCH**| The search input is displaying properly.
-||||-> There is possible to type text into the input|
-||||-> The search field contains the image of the loop|
-||||-> The placeholder with the text "Search on any games and deals"|
-||||-> The placeholder disappears after inserting the first letter of the searched expression|
-||||-> By pressing an enter key it moves users to the page with the searched results |
+|| | **SEARCH**| The search input is displaying properly. There is possible to type text into the input. The search field contains an icon of the loop. The input contains a placeholder with the text "Search on any games and deals" and it disappears after inserting the first letter of the searched expression. By pressing an enter key it moves users to the page with the searched results.
 || |||
 || |||
 || | **COUNTRY** |The Country is displaying. It displays a default or selected country, for instance "US". Clicking on it displays a pop-up "Select Country" |
-|| |Select country - pop-up|-> The pop-up Select country is displaying after clicking on the "Country" in the header. It contains two parts "Select Country" and "Find Country" |
+|| |Select country - pop-up|The pop-up Select country is displaying after clicking on the "Country" in the header. It contains two parts "Select Country" and "Find Country" |
 ||| Select Country | The "Select Country" is displaying properly on the pop-up on the top. It contains up 1 up to 4 last selected countries.|
 ||| Find Country | The "Find Country" is displaying properly on the pop-up below. Clicking on it shows the cursor for typing. Inserting the first letter expands a select box with 5 countries that contain this letter. By typing the full name of any country, for instance, "Canada", it will display Canada to be able to select it. Clicking on "Canada" makes the pop-up disappear and the country "Canada" will display in the item  "Country" as "CA"|
 || |||
 || |||
 || | **CURRENCY** | The "Currency" is displayed properly. It contains a currency according to the default or selected country. By clicking on it is displayed pop-up "Select Currency".|
-||| Select Currency - pop-up|-> The pop-up "Select Currency" is displaying properly. Clicking on some currency makes the pop-up disappear and chosen currency will display in the item "Currency".|
+||| Select Currency - pop-up| The pop-up "Select Currency" is displaying properly. Clicking on some currency makes the pop-up disappear and chosen currency will display in the item "Currency".|
 || |||
 || |||
 || | **SETTINGS** | The Settings is displaying properly as an icon of the "sprocket" and clicking on it moves users to the page "Account Settings"|
@@ -32,7 +27,7 @@ Testing of the https://next.isthereanydeal.com/
 || |||
 || | **SIGN IN** | The "Sign in" is displaying properly. It contains an icon of the "entrance" and the text "SIGN IN". Clicking on it display a pop-up for signing in. |
 || |||
-|| | Sign in - pop-up|-> The "SIGN IN" pop-up is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account. The pop-up is possible to close by the cross on the top right corner.|
+|| | Sign in - pop-up| The "SIGN IN" pop-up is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account. The pop-up is possible to close by the cross on the top right corner.|
 || | Sign in through Steam | The "Sign in through Steam" is displaying properly. It contains an icon of Steam and clicking on it redirect users to the login page https://steamcommunity.com/openid/login. After logging in users are redirected back to the ITAD homepage. |
 || | Sign in using IsThereAnyDeal account | The "Sign in using IsThereAnyDeal account" is displaying properly. It contains 3 items: "Email" input, "Password" input and a button "Sign in". |
 ||| Email - input | The "Email" input is displayed properly. It contains a placeholder "Your email" which disappears after inserting the first letter. It is possible to type into the input. Input is validating a proper email format. The validation of the wrong email format is displayed as a red border of the input, displayed an error message on the top of the pop-up which is possible to close by the cross on the top right corner and while mouse over the input is displayed a white bubble and an error description. |
