@@ -30,7 +30,7 @@ Testing of the https://next.isthereanydeal.com/
 || | **SETTINGS** | The Settings is displaying properly as an icon of the "sprocket" and clicking on it moves users to the page "Account Settings"|
 || |||
 || |||
-|| | **SIGN IN** | The "Sign in" is displaying properly and clicking on it display a pop-up for to sign in. |
+|| | **SIGN IN** | The "Sign in" is displaying properly. It contains an icon of the "entrance" and the text "SIGN IN". Clicking on it display a pop-up for signing in. |
 || |||
 || | Sign in - pop-up|-> The "SIGN IN" pop-up is displaying properly and contains three parts "Sign in through Steam", "Sign in using IsThereAnyDeal account" and links for forgotten password and for a new creation of the account. The pop-up is possible to close by the cross on the top right corner.|
 || | Sign in through Steam | The "Sign in through Steam" is displaying properly. It contains an icon of Steam and clicking on it redirect users to the login page https://steamcommunity.com/openid/login. After logging in users are redirected back to the ITAD homepage. |
@@ -41,7 +41,7 @@ Testing of the https://next.isthereanydeal.com/
 || |||
 || | Forgot password - link | The link "Forgot password" is displaying properly. After clicking on it is displaying a pop-up for a "Password Reset". |
 || | Password reset - pop-up| The "Password reset pop-up" is displaying properly. The pop-up contains an "Email" input and a button "Reset password". |
-|| | Email - input | The "Email" input is displaying properly. It contains a placeholder "Your email" which disappears after inserting the first letter.The input is validating while it is not filled up or the format of the email is not correct. While validating has the input a red border and on the top of the pop-up is displayed an error message.|
+|| | Email - input | The "Email" input is displaying properly. It contains a placeholder "Your email" which disappears after inserting the first letter. The input is validating while it is not filled up or the format of the email is not correct. While validating has the input a red border and on the top of the pop-up is displayed an error message.|
 || | Reset password - button |The button "Password Reset" is displaying properly. Clicking on the button while input is filled up correctly the pop-up disappears and is displayed a message "Please check your email We have sent you an email with a password reset link" |
 || | Password Reset - an email with link| The email for a "Password reset" is displaying correctly. It contains a header with a logo and social media icons with links. Informative text about the resetting password and link for the resetting password. By clicking on the link is displayed a pop-up "Set your new password"|
 || |Set your new password - pop-up| The pop-up "Set your new password" is displaying properly. It contains a "Password" input with a link for strong password recommendation and a "Repeat password" input | 
@@ -62,8 +62,8 @@ Testing of the https://next.isthereanydeal.com/
 || |Create Account - button| _An error occurred during form submission_ - can't finish this part.|
 || |||
 || |||
-|| | **SIGN OUT** ||
-|| | **USERNAME** ||
+|| | **SIGN OUT** | The "Sign out" is displaying properly. It contains an icon of the "exit" and the text "SIGN OUT". Clicking on it sign out the user.|
+|| | **USERNAME** | The User name is displaying properly in the right part of the header It is displayed directly after signing up. It is not displayed while the user is not signed up. It contains an icon o|
 || |Link to the Profile Overview||
 || |||
 || |||
